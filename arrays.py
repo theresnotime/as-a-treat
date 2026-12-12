@@ -318,6 +318,7 @@ FOLX = [
     "Bunnies",
     "Cheetahs",
     "Sneps",
+    "40C3 attendees",
 ]
 
 # Note: The case of these will not be changed.
