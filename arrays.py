@@ -1208,4 +1208,11 @@ TREATS = [
     "67 amps",
     "30 to 40 olives",
     "a seahorse emoji",
+    "a nice day out at the robot cheese factory",
+    "141 Karl Marx Labubus in a jar",
+    "a tactical Furby",
+    "a Turing-complete train timetable",
+    "a surprise containment breach",
+    "a bad horse, the thoroughbred of sin,",
+    "a lovely weekend",
 ]
